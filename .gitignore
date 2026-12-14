@@ -1,0 +1,16 @@
+.build/
+.swiftpm/
+.DS_Store
+xcuserdata/
+*.dSYM/
+*.app/
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.key
+/library.json
+/Records/
+/Wiki/
+/Sources/*.txt
